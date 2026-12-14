@@ -22813,6 +22813,36 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 26fb440f44dfa8a46a983aea2a8a46a8, type: 3}
   m_PrefabInstance: {fileID: 1457508338}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1462695690 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3509348602602292350, guid: 41c18b01632adf74ea6a934a276230f8, type: 3}
+  m_PrefabInstance: {fileID: 2366098348177573072}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1462695696 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7632884577229403834, guid: 41c18b01632adf74ea6a934a276230f8, type: 3}
+  m_PrefabInstance: {fileID: 2366098348177573072}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462695690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
+--- !u!114 &1462695697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462695690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 943e268117ea5f94091e3a77294ebd86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishingRodController
+  _grabable: {fileID: 1462695696}
+  _rightHand: {fileID: 2079294239}
 --- !u!4 &1466452459 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e66318fabc72dca48b26d59228722680, type: 3}
@@ -32403,6 +32433,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 16bfb215dc2be824e9c3067077b86429, type: 3}
+--- !u!4 &2079294239 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1670256625, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  m_PrefabInstance: {fileID: 134497676}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2084194897
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33473,10 +33508,17 @@ PrefabInstance:
       propertyPath: m_AttachEaseInTime
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7632884577229403834, guid: 41c18b01632adf74ea6a934a276230f8, type: 3}
+      propertyPath: m_UseDynamicAttach
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3509348602602292350, guid: 41c18b01632adf74ea6a934a276230f8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1462695697}
   m_SourcePrefab: {fileID: 100100000, guid: 41c18b01632adf74ea6a934a276230f8, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
