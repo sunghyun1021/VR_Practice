@@ -16,7 +16,7 @@ public class Bobber : MonoBehaviour
     private Rigidbody _rigidbody;
     private Vector3 _onWaterPosition;
     private IEnumerator _returnRoutine;
-    private HashSet<Collision> _waterCollisions = new();
+    private HashSet<GameObject> _waterCollisions = new();
     private bool _isOnWater;
     private bool _isThrown;
     
@@ -46,13 +46,21 @@ public class Bobber : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-        if ((1 << _waterLayer.value & collision.gameObject.layer) != 1) return;
+        Debug.Log($"1 << _waterLayer.value : {_waterLayer.value} , collision.gameObject.layer : {1 << collision.gameObject.layer}");
+        if ((_waterLayer.value & (1 << collision.gameObject.layer)) == 0)
+        {
+            Debug.Log("Layer에서 걸림");
+            return;
+        }
         
+        if (_waterCollisions.Contains(collision.gameObject))
+        {
+            Debug.Log("Hash에서 걸림");
+            return;
+        }
         
-        
-        if (_waterCollisions.Contains(collision)) return;
-        
-        _waterCollisions.Add(collision);
+        Debug.Log("넘어옴");
+        _waterCollisions.Add(collision.gameObject);
         _isOnWater = true;
         Debug.Log($"물에 닿음 _isOnWater : {_isOnWater}");
         
@@ -85,7 +93,6 @@ public class Bobber : MonoBehaviour
         
         transform.position = _returnPoint.position;
         
-        Debug.Log("Return 코루틴 끝남");
         
         _isThrown = false;
         _returnRoutine = null;

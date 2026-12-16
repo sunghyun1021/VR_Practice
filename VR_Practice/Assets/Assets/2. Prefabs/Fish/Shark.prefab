@@ -56,31 +56,31 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.391
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.019
+      value: 0.114
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.007
+      value: -2.218
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -88,7 +88,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: 3073277408914561870, guid: f8015ee1511703447948c306d6a2697a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z

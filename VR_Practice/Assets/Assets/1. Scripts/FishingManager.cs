@@ -21,7 +21,12 @@ public class FishingManager : MonoBehaviour
     {
         CaculateTime();
 
-        if (_isCaculatingTime && _endTime >= Time.time)
+        if (!_bobber.IsOnWater)
+        {
+            _isCaculatingTime = false;
+        }
+        
+        if (_isCaculatingTime && Time.time >= _endTime)
         {
             GetFish();
             _isCaculatingTime = false;
@@ -47,5 +52,7 @@ public class FishingManager : MonoBehaviour
         FishController fish = Instantiate(_fishes[rand], _bobberEdge);
         fish.transform.position = _bobberEdge.position;
         fish.transform.forward = Vector3.up;
+
+        _isSetTime = false;
     }
 }
